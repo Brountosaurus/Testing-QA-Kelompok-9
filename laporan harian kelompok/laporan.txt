@@ -6,3 +6,5 @@ Seluruh perkembangan pekerjaan akan didokumentasikan melalui GitHub kelompok.
 day 1 : mengumpulkan informasi dari owner pemilik caffe
 day 2 : selanjutnya di lakukan testing blackbox 
 day 3 : selanjutnya akan di proses whitebox.
+
+tanggal 03/12/2026 : setelah menunggu kepastian dari pihak owner yg tidak mengijinkan kita untuk  melakukan testing dan qa, kita sudah memiliki objek baru yaitu web perpustakaan smpn 19 tangsel, kelompok kami sudah mencoba untuk testing blackbox dan white box yang di kerjakan oleh sheril dan wildan azz zikri taufik, selanjutnya akan dilakukan wawancara bersama qa propesional.
