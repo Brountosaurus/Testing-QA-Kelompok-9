@@ -16,11 +16,11 @@ Proyek pengujian perangkat lunak untuk memenuhi tugas mata kuliah Testing dan QA
 | Wildan Az Zikri Taufik | NIM |
 | Yoga Zahrudin | NIM |
 | Zikri Maulana | NIM |
-
 | Status izin | pemilik	Izin pengujian diberikan 03/12/2026 via WhatsApp; akses source code menunggu jawaban |
 
 Peta repo
 | Folder	| Isi	Dokumen 29119-3 |
+|------|------------|
 | 00-informasi-umum |	Tabel informasi umum, izin, tailoring	Bagian 0 |
 | 01-test-plan |	Rencana pengujian	Dok. 3 |
 | 02-test-design |	Model uji dan spesifikasi kasus uji	Dok. 6, 7 (8-10 diringkas di Test Plan) |
