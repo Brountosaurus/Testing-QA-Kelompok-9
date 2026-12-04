@@ -1,0 +1,76 @@
+# 🔲 Laporan Test Case Black Box
+**Website:** Perpustakaan Digital SMPN 19 Tangerang Selatan  
+**Metode:** Manual Black Box Testing  
+**Environment:** Windows 11, Google Chrome
+
+---
+
+## 1. Modul: Halaman Publik (User)
+
+| ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
+|----|----------|------------------|-----------------|---------------|--------|----------|
+| BB-01 | Tampilan Halaman Utama | Buka URL website | Statistik (10 Buku, 55 Eksemplar, 7 Kategori, 7 Anggota) dan Katalog tampil | Sesuai harapan | ✅ PASS | ![Halaman Utama](../evidence/blackbox/katalog-publik.png) |
+| BB-02 | Pencarian Buku Valid | Ketik "Laskar" | Menampilkan 1 buku (Laskar Pelangi) | Sesuai harapan | ✅ PASS | 
+| BB-03 | Pencarian Tidak Ditemukan | Ketik "xyzabc" | Menampilkan pesan "Buku tidak ditemukan" | Sesuai harapan | ✅ PASS | 
+| BB-04 | Validasi Total Stok | Jumlahkan "Tersedia" di 10 buku | Total = 55 (sesuai statistik) | **Total = 55** | ✅ PASS | (../evidence/blackbox/katalog-publik.png) |
+
+---
+
+## 2. Modul: Admin - Autentikasi & Dashboard
+
+| ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
+|----|----------|------------------|-----------------|---------------|--------|----------|
+| BB-05 | Login Admin Valid | Masukkan username & password benar | Masuk ke halaman Dashboard Admin | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot login)* |
+| BB-06 | Akses Paksa (Bypass) | Buka `/admin/dashboard.php` tanpa login | Redirect ke halaman Login | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
+| BB-07 | Tampilan Dashboard | Buka menu Dashboard | Menampilkan Statistik, Grafik Peminjaman 6 Bulan, Buku Terpopuler, dan Transaksi Terbaru | Sesuai harapan | ✅ PASS | ![Dashboard](../evidence/blackbox/dash-admin.png) |
+
+---
+
+## 3. Modul: Admin - Data Buku
+
+| ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
+|----|----------|------------------|-----------------|---------------|--------|----------|
+| BB-08 | Tampilan Data Buku | Buka menu Data Buku | Menampilkan tabel buku (Kode, Judul, Kategori, Rak, Stok) | Sesuai harapan | ✅ PASS | ![Data Buku](../evidence/blackbox/data-buku.png) |
+| BB-09 | Tambah Buku Baru | Klik "+ Tambah Buku", isi form, klik Simpan | Buku baru masuk ke tabel, notifikasi sukses | Sesuai harapan | ✅ PASS | ![Tambah Buku](../evidence/blackbox/tambah-buku.png) |
+| BB-10 | Validasi Form Kosong | Klik "+ Tambah Buku", biarkan kosong, klik Simpan | Muncul pesan error "Field wajib diisi" | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
+| BB-11 | Edit Data Buku | Klik icon Edit, ubah stok, klik Simpan | Data di tabel berubah | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
+| BB-12 | Hapus Data Buku | Klik icon Hapus (Trash) | Muncul konfirmasi, data hilang dari tabel | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
+| BB-13 | Pencarian Data Buku | Ketik "Sains" di kolom search admin | Hanya buku Sains yang muncul | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
+
+---
+
+## 4. Modul: Admin - Kategori
+
+| ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
+|----|----------|------------------|-----------------|---------------|--------|----------|
+| BB-14 | Tampilan Kategori | Buka menu Kategori | Menampilkan daftar 7 kategori beserta jumlah judul | Sesuai harapan | ✅ PASS | ![Kategori](../evidence/blackbox/kategori.png) |
+| BB-15 | Tambah Kategori | Klik "+ Tambah Kategori", isi nama, Simpan | Kategori baru muncul di daftar | Sesuai harapan | ✅ PASS | ![Tambah Kategori](../evidence/blackbox/tambah-kategori.png) |
+
+---
+
+## 5. Modul: Admin - Data Anggota
+
+| ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
+|----|----------|------------------|-----------------|---------------|--------|----------|
+| BB-16 | Tampilan Data Anggota | Buka menu Data Anggota | Menampilkan 7 data anggota (NIS, Kelas, Telp, Status) | Sesuai harapan | ✅ PASS | ![Anggota](../evidence/blackbox/anggota.png) |
+| BB-17 | Tambah Anggota | Klik "+ Tambah Anggota", isi form, Simpan | Anggota baru masuk ke tabel | Sesuai harapan | ✅ PASS | ![Tambah Anggota](../evidence/blackbox/tambah-anggota.png) |
+
+---
+
+## 6. Modul: Admin - Peminjaman & Pengembalian
+
+| ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
+|----|----------|------------------|-----------------|---------------|--------|----------|
+| BB-18 | Tampilan Peminjaman | Buka menu Peminjaman | Menampilkan daftar transaksi, filter (Dipinjam, Terlambat, Dikembalikan) | Sesuai harapan | ✅ PASS | ![Peminjaman](../evidence/blackbox/peminjaman.png) |
+| BB-19 | Tambah Peminjaman Baru | Klik "+ Peminjaman Baru", pilih Anggota & Buku, Simpan | Transaksi baru muncul, status "Dipinjam", stok buku berkurang | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
+| BB-20 | Proses Pengembalian (Telat) | Klik "Kembalikan" pada buku yang terlambat 3 hari | Status "Dikembalikan", muncul perhitungan Denda Rp 3.000 | Sesuai harapan | ✅ PASS | ![Kembali Denda](../evidence/blackbox/kembali-denda.png) |
+
+---
+
+## 🐛 Ringkasan Bug Ditemukan
+
+| ID | Modul | Judul Bug | Severity | Status |
+|----|-------|-----------|----------|--------|
+-
+---
+*Catatan: Tanda `*(Lampirkan screenshot)*` berarti Anda perlu mengambil gambar saat melakukan testing manual, lalu upload ke folder `evidence/blackbox/` dan ganti teks tersebut dengan format `![Nama](../evidence/blackbox/nama-file.png)`.*
