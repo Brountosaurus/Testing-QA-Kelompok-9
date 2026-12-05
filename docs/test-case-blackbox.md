@@ -9,7 +9,7 @@
 
 | ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
 |----|----------|------------------|-----------------|---------------|--------|----------|
-| BB-01 | Tampilan Halaman Utama | Buka URL website | Statistik (10 Buku, 55 Eksemplar, 7 Kategori, 7 Anggota) dan Katalog tampil | Sesuai harapan | ✅ PASS | ![Halaman Utama.jpeg](../evidence/blackbox/Halaman Utama.jpeg) |
+| BB-01 | Tampilan Halaman Utama | Buka URL website | Statistik (10 Buku, 55 Eksemplar, 7 Kategori, 7 Anggota) dan Katalog tampil | Sesuai harapan | ✅ PASS | ![Halaman Utama](../evidence/blackbox/Halaman%20Utama.jpeg) |
 | BB-02 | Pencarian Buku Valid | Ketik "Laskar" | Menampilkan 1 buku (Laskar Pelangi) | Sesuai harapan | ✅ PASS | 
 | BB-03 | Pencarian Tidak Ditemukan | Ketik "xyzabc" | Menampilkan pesan "Buku tidak ditemukan" | Sesuai harapan | ✅ PASS | 
 | BB-04 | Validasi Total Stok | Jumlahkan "Tersedia" di 10 buku | Total = 55 (sesuai statistik) | **Total = 55** | ✅ PASS | (../evidence/blackbox/katalog-publik.png) |
