@@ -10,8 +10,8 @@
 | ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
 |----|----------|------------------|-----------------|---------------|--------|----------|
 | BB-01 | Tampilan Halaman Utama | Buka URL website | Statistik (10 Buku, 55 Eksemplar, 7 Kategori, 7 Anggota) dan Katalog tampil | Sesuai harapan | ✅ PASS | ![Halaman Utama](../evidence/blackbox/Halaman%20Utama.jpeg) |
-| BB-02 | Pencarian Buku Valid | Ketik "Laskar" | Menampilkan 1 buku (Laskar Pelangi) | Sesuai harapan | ✅ PASS | 
-| BB-03 | Pencarian Tidak Ditemukan | Ketik "xyzabc" | Menampilkan pesan "Buku tidak ditemukan" | Sesuai harapan | ✅ PASS | 
+| BB-02 | Pencarian Buku Valid | Ketik "Laskar" | Menampilkan 1 buku (Laskar Pelangi) | Sesuai harapan | ✅ PASS | ![Pencarian Buku](../evidence/blackbox/Pencarian%20Buku.jpeg)
+| BB-03 | Pencarian Tidak Ditemukan | Ketik "xyzabc" | Menampilkan pesan "Buku tidak ditemukan" | Sesuai harapan | ✅ PASS | ![Pencarian Tidak Ditemukan](../evidence/blackbox/Pencarian%20Tidak%20Ditemukan.jpeg)
 | BB-04 | Validasi Total Stok | Jumlahkan "Tersedia" di 10 buku | Total = 55 (sesuai statistik) | **Total = 55** | ✅ PASS | (../evidence/blackbox/katalog-publik.png) |
 
 ---
@@ -20,9 +20,9 @@
 
 | ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
 |----|----------|------------------|-----------------|---------------|--------|----------|
-| BB-05 | Login Admin Valid | Masukkan username & password benar | Masuk ke halaman Dashboard Admin | Sesuai harapan | ✅ PASS | [*(Lampirkan screenshot login)*](https://github.com/Brountosaurus/Testing-QA-Kelompok-9/blob/64de4d757586bb77e398b5db9da9d05b86980d1c/evidence/blackbox/Login%20Admin.jpeg) |
-| BB-06 | Akses Paksa (Bypass) | Buka `/admin/dashboard.php` tanpa login | Redirect ke halaman Login | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
-| BB-07 | Tampilan Dashboard | Buka menu Dashboard | Menampilkan Statistik, Grafik Peminjaman 6 Bulan, Buku Terpopuler, dan Transaksi Terbaru | Sesuai harapan | ✅ PASS | https://github.com/Brountosaurus/Testing-QA-Kelompok-9/blob/cbb2e5ff9edb187830d6a1a1164f0a0bfed96d35/evidence/blackbox/dashboard.png |
+| BB-05 | Login Admin Valid | Masukkan username & password benar | Masuk ke halaman Dashboard Admin | Sesuai harapan | ✅ PASS | ![Login Admin](../evidence/blackbox/Login%20Admin.jpeg) |
+| BB-06 | Akses Paksa (Bypass) | Buka `/admin/dashboard.php` tanpa login | Redirect ke halaman Login | Sesuai harapan | ✅ PASS | ![Login Salah](../evidence/blackbox/Login%20Salah.jpeg) |
+| BB-07 | Tampilan Dashboard | Buka menu Dashboard | Menampilkan Statistik, Grafik Peminjaman 6 Bulan, Buku Terpopuler, dan Transaksi Terbaru | Sesuai harapan | ✅ PASS | ![Dashboard Admin](../evidence/blackbox/Dashboard%20Admin.jpeg) |
 
 ---
 
@@ -33,9 +33,9 @@
 | BB-08 | Tampilan Data Buku | Buka menu Data Buku | Menampilkan tabel buku (Kode, Judul, Kategori, Rak, Stok) | Sesuai harapan | ✅ PASS | !https://github.com/Brountosaurus/Testing-QA-Kelompok-9/blob/cbb2e5ff9edb187830d6a1a1164f0a0bfed96d35/evidence/blackbox/data%20buku.png|
 | BB-09 | Tambah Buku Baru | Klik "+ Tambah Buku", isi form, klik Simpan | Buku baru masuk ke tabel, notifikasi sukses | Sesuai harapan | ✅ PASS | https://github.com/Brountosaurus/Testing-QA-Kelompok-9/blob/cbb2e5ff9edb187830d6a1a1164f0a0bfed96d35/evidence/blackbox/tambah%20buku.png |
 | BB-10 | Validasi Form Kosong | Klik "+ Tambah Buku", biarkan kosong, klik Simpan | Muncul pesan error "Field wajib diisi" | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
-| BB-11 | Edit Data Buku | Klik icon Edit, ubah stok, klik Simpan | Data di tabel berubah | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
-| BB-12 | Hapus Data Buku | Klik icon Hapus (Trash) | Muncul konfirmasi, data hilang dari tabel | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
-| BB-13 | Pencarian Data Buku | Ketik "Sains" di kolom search admin | Hanya buku Sains yang muncul | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
+| BB-11 | Edit Data Buku | Klik icon Edit, ubah stok, klik Simpan | Data di tabel berubah | Sesuai harapan | ✅ PASS | ![Edit Buku](../evidence/blackbox/Edit%20Buku.jpeg) |
+| BB-12 | Hapus Data Buku | Klik icon Hapus (Trash) | Muncul konfirmasi, data hilang dari tabel | Sesuai harapan | ✅ PASS | ![Hapus Buku](../evidence/blackbox/Hapus%20Buku.jpeg)|
+| BB-13 | Pencarian Data Buku | Ketik "Sains" di kolom search admin | Hanya buku Sains yang muncul | Sesuai harapan | ✅ PASS | ![Pencarian Buku](../evidence/blackbox/Pencarian%20Buku.jpeg) |
 
 ---
 
