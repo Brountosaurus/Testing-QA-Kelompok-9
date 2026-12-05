@@ -32,7 +32,7 @@
 |----|----------|------------------|-----------------|---------------|--------|----------|
 | BB-08 | Tampilan Data Buku | Buka menu Data Buku | Menampilkan tabel buku (Kode, Judul, Kategori, Rak, Stok) | Sesuai harapan | ✅ PASS | !https://github.com/Brountosaurus/Testing-QA-Kelompok-9/blob/cbb2e5ff9edb187830d6a1a1164f0a0bfed96d35/evidence/blackbox/data%20buku.png|
 | BB-09 | Tambah Buku Baru | Klik "+ Tambah Buku", isi form, klik Simpan | Buku baru masuk ke tabel, notifikasi sukses | Sesuai harapan | ✅ PASS | https://github.com/Brountosaurus/Testing-QA-Kelompok-9/blob/cbb2e5ff9edb187830d6a1a1164f0a0bfed96d35/evidence/blackbox/tambah%20buku.png |
-| BB-10 | Validasi Form Kosong | Klik "+ Tambah Buku", biarkan kosong, klik Simpan | Muncul pesan error "Field wajib diisi" | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
+| BB-10 | Validasi Form Kosong | Klik "+ Tambah Buku", biarkan kosong, klik Simpan | Muncul pesan error "Field wajib diisi" | Sesuai harapan | ✅ PASS | ![Form Kosong](../evidence/blackbox/Form%20Kosong.jpeg)|
 | BB-11 | Edit Data Buku | Klik icon Edit, ubah stok, klik Simpan | Data di tabel berubah | Sesuai harapan | ✅ PASS | ![Edit Buku](../evidence/blackbox/Edit%20Buku.jpeg) |
 | BB-12 | Hapus Data Buku | Klik icon Hapus (Trash) | Muncul konfirmasi, data hilang dari tabel | Sesuai harapan | ✅ PASS | ![Hapus Buku](../evidence/blackbox/Hapus%20Buku.jpeg)|
 | BB-13 | Pencarian Data Buku | Ketik "Sains" di kolom search admin | Hanya buku Sains yang muncul | Sesuai harapan | ✅ PASS | ![Pencarian Buku](../evidence/blackbox/Pencarian%20Buku.jpeg) |
@@ -43,8 +43,8 @@
 
 | ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
 |----|----------|------------------|-----------------|---------------|--------|----------|
-| BB-14 | Tampilan Kategori | Buka menu Kategori | Menampilkan daftar 7 kategori beserta jumlah judul | Sesuai harapan | ✅ PASS | ![Kategori](../evidence/blackbox/kategori.png) |
-| BB-15 | Tambah Kategori | Klik "+ Tambah Kategori", isi nama, Simpan | Kategori baru muncul di daftar | Sesuai harapan | ✅ PASS | ![Tambah Kategori](../evidence/blackbox/tambah-kategori.png) |
+| BB-14 | Tampilan Kategori | Buka menu Kategori | Menampilkan daftar 7 kategori beserta jumlah judul | Sesuai harapan | ✅ PASS | ![Kategori](../evidence/blackbox/Kategori.jpeg) |
+| BB-15 | Tambah Kategori | Klik "+ Tambah Kategori", isi nama, Simpan | Kategori baru muncul di daftar | Sesuai harapan | ✅ PASS | ![Tambah Kategori](../evidence/blackbox/Tambah%20Kategori.jpeg) |
 
 ---
 
@@ -53,7 +53,7 @@
 | ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
 |----|----------|------------------|-----------------|---------------|--------|----------|
 | BB-16 | Tampilan Data Anggota | Buka menu Data Anggota | Menampilkan 7 data anggota (NIS, Kelas, Telp, Status) | Sesuai harapan | ✅ PASS | ![Anggota](../evidence/blackbox/anggota.png) |
-| BB-17 | Tambah Anggota | Klik "+ Tambah Anggota", isi form, Simpan | Anggota baru masuk ke tabel | Sesuai harapan | ✅ PASS | ![Tambah Anggota](../evidence/blackbox/tambah-anggota.png) |
+| BB-17 | Tambah Anggota | Klik "+ Tambah Anggota", isi form, Simpan | Anggota baru masuk ke tabel | Sesuai harapan | ✅ PASS | ![Tambah Anggota](../evidence/blackbox/Tambah%20Anggota.jpeg) |
 
 ---
 
