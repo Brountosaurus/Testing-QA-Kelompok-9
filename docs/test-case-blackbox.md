@@ -22,7 +22,7 @@
 |----|----------|------------------|-----------------|---------------|--------|----------|
 | BB-05 | Login Admin Valid | Masukkan username & password benar | Masuk ke halaman Dashboard Admin | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot login)* |
 | BB-06 | Akses Paksa (Bypass) | Buka `/admin/dashboard.php` tanpa login | Redirect ke halaman Login | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
-| BB-07 | Tampilan Dashboard | Buka menu Dashboard | Menampilkan Statistik, Grafik Peminjaman 6 Bulan, Buku Terpopuler, dan Transaksi Terbaru | Sesuai harapan | ✅ PASS | ![Dashboard](../evidence/blackbox/dash-admin.png) |
+| BB-07 | Tampilan Dashboard | Buka menu Dashboard | Menampilkan Statistik, Grafik Peminjaman 6 Bulan, Buku Terpopuler, dan Transaksi Terbaru | Sesuai harapan | ✅ PASS | https://github.com/Brountosaurus/Testing-QA-Kelompok-9/blob/cbb2e5ff9edb187830d6a1a1164f0a0bfed96d35/evidence/blackbox/dashboard.png |
 
 ---
 
@@ -30,8 +30,8 @@
 
 | ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
 |----|----------|------------------|-----------------|---------------|--------|----------|
-| BB-08 | Tampilan Data Buku | Buka menu Data Buku | Menampilkan tabel buku (Kode, Judul, Kategori, Rak, Stok) | Sesuai harapan | ✅ PASS | ![Data Buku](../evidence/blackbox/data-buku.png) |
-| BB-09 | Tambah Buku Baru | Klik "+ Tambah Buku", isi form, klik Simpan | Buku baru masuk ke tabel, notifikasi sukses | Sesuai harapan | ✅ PASS | ![Tambah Buku](../evidence/blackbox/tambah-buku.png) |
+| BB-08 | Tampilan Data Buku | Buka menu Data Buku | Menampilkan tabel buku (Kode, Judul, Kategori, Rak, Stok) | Sesuai harapan | ✅ PASS | !https://github.com/Brountosaurus/Testing-QA-Kelompok-9/blob/cbb2e5ff9edb187830d6a1a1164f0a0bfed96d35/evidence/blackbox/data%20buku.png|
+| BB-09 | Tambah Buku Baru | Klik "+ Tambah Buku", isi form, klik Simpan | Buku baru masuk ke tabel, notifikasi sukses | Sesuai harapan | ✅ PASS | https://github.com/Brountosaurus/Testing-QA-Kelompok-9/blob/cbb2e5ff9edb187830d6a1a1164f0a0bfed96d35/evidence/blackbox/tambah%20buku.png |
 | BB-10 | Validasi Form Kosong | Klik "+ Tambah Buku", biarkan kosong, klik Simpan | Muncul pesan error "Field wajib diisi" | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
 | BB-11 | Edit Data Buku | Klik icon Edit, ubah stok, klik Simpan | Data di tabel berubah | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
 | BB-12 | Hapus Data Buku | Klik icon Hapus (Trash) | Muncul konfirmasi, data hilang dari tabel | Sesuai harapan | ✅ PASS | *(Lampirkan screenshot)* |
