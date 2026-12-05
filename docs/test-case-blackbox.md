@@ -52,7 +52,7 @@
 
 | ID | Skenario | Tindakan / Input | Expected Result | Actual Result | Status | Evidence |
 |----|----------|------------------|-----------------|---------------|--------|----------|
-| BB-16 | Tampilan Data Anggota | Buka menu Data Anggota | Menampilkan 7 data anggota (NIS, Kelas, Telp, Status) | Sesuai harapan | ✅ PASS | ![Anggota](../evidence/blackbox/anggota.png) |
+| BB-16 | Tampilan Data Anggota | Buka menu Data Anggota | Menampilkan 7 data anggota (NIS, Kelas, Telp, Status) | Sesuai harapan | ✅ PASS | ![Data Anggota](../evidence/blackbox/Data%20Anggota.jpeg) |
 | BB-17 | Tambah Anggota | Klik "+ Tambah Anggota", isi form, Simpan | Anggota baru masuk ke tabel | Sesuai harapan | ✅ PASS | ![Tambah Anggota](../evidence/blackbox/Tambah%20Anggota.jpeg) |
 
 ---
