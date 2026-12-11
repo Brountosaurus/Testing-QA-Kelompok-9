@@ -70,5 +70,3 @@ Standar membolehkan penyesuaian (tailoring), asalkan keputusannya dicatat besert
 | 13 | Hasil Aktual dan Hasil Uji | **Dipakai** | Bukti pelaksanaan. | Dok. 13 |
 | 14 | Catatan Eksekusi Uji | **Dipakai (ringkas)** | Kronologi pengujian. | Dok. 14 |
 | 15 | Laporan Insiden | **Dipakai** | Setiap temuan dicatat sebagai bug. | Dok. 15 |
-
-- [ ] Hapus bagian "PANDUAN MEMBACA" dan semua tanda 🟡 / ⚠️ / 📝, lalu pecah ke folder repo
