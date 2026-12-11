@@ -44,7 +44,7 @@ Perhitungan *Cyclomatic Complexity* menggunakan rumus $V(G) = E - N + 2 = P + 1$
 
 | ID | Modul & Baris | Jalur Logika / Branch | Input Uji | Expected Result | Actual Result | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :---: |
-| **WB-01** | `login.php:33-39` | Autentikasi kredensial valid + regenerasi sesi | `username="admin"`, `password="admin123"` | Sesi dibuat, ID sesi berubah, redirect ke `admin/dashboard.php` | Berhasil login dan meregenerasi `PHPSESSID` | **PASS** |
+| **WB-01** | `login.php:33-39` | Autentikasi kredensial valid + regenerasi sesi | `username=[disamarkan`, `password=[disamarkan]` | Sesi dibuat, ID sesi berubah, redirect ke `admin/dashboard.php` | Berhasil login dan meregenerasi `PHPSESSID` | **PASS** |
 | **WB-02** | `login.php:33-35` | Uji SQL Injection pada parameter `username` | `username="' OR '1'='1"`, `password="x"` | Query terparameter menolak payload, mencatat attempt | Payload diperlakukan sebagai literal string; login ditolak | **PASS** |
 | **WB-03** | `login.php:27-32` | Rate-limiting login setelah 5x gagal dari IP yang sama | 6x percobaan password salah berturut-turut | Percobaan ke-6 diblokir selama 15 menit | Terblokir via `login_attempts`, namun terikat IP saja (lihat `FINDING-04`) | **FAIL** |
 | **WB-04** | `logout.php:4-14` | Akses langsung `logout.php` via metode `GET` | Buka URL `/logout.php` saat sesi aktif | Tidak langsung menghapus sesi; tampilkan konfirmasi `POST` | Menampilkan halaman konfirmasi dengan token CSRF | **PASS** |
