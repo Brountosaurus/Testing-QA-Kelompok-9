@@ -18,7 +18,7 @@ Proyek pengujian untuk tugas mata kuliah **Testing dan QA**, Universitas Pamulan
 | --- | --- | --- |
 | Sheril Lestari | 231011400502 | - |
 | Wildan Az Zikri Taufik | 231011403588 | - |
-| Yoga Zahrudin | - | - |
+| Yoga Zahrudin | 221011403059 | - |
 | Zikri Maulana | 231011401727 | - |
 
 ## Izin dan Etika Pengujian
