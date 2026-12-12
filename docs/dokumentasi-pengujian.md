@@ -20,8 +20,8 @@
 | --- | --- | --- |
 | Sheril Lestari | 231011400502 | - |
 | Wildan Az Zikri Taufik | 231011403588 | - |
-| Yoga Zahrudin | - | - |
-| Zikri Maulana | - | - |
+| Yoga Zahrudin | 221011403059 | - |
+| Zikri Maulana | 231011401727 | - |
 
 
 ## 0.2 Nomor dokumen
