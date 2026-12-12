@@ -1,0 +1,64 @@
+#Pertanyaan Konsultasi QA
+
+Kelompok 9 · Universitas Pamulang · Testing dan QA · Dosen: Asep Erland
+---
+
+## Pertanyaan inti
+
+### 1. Dokumen apa yang benar-benar dibuat di tim? Standar penuh atau disederhanakan?
+
+**Jawaban Narasumber:** Di praktik, standar seperti ISO/IEC/IEEE 29119 jarang diikuti penuh. Tim biasanya memakai versi ringan: rencana atau strategi pengujian, kasus uji (di spreadsheet atau alat manajemen uji), laporan bug (di issue tracker), dan ringkasan hasil. Dokumen formal lengkap lebih umum pada proyek yang diatur regulasi (kesehatan, keuangan, penerbangan) atau kontrak formal.
+
+**Penerapan di proyek kami:** Kami memilih 8 dari 15 dokumen (tailoring) dan mencatat alasannya di Test Plan bagian 16.
+
+### 2. Dokumen minimum untuk aplikasi kecil
+
+**Jawaban Narasumber:** Untuk aplikasi kecil, dokumen yang paling berguna adalah ruang lingkup dan pendekatan uji (satu halaman), daftar kasus uji beserta hasilnya, laporan bug yang bisa diulang, dan ringkasan akhir (apa yang diuji, apa yang tidak, risiko tersisa). Dokumen lain dipakai hanya jika ada yang membutuhkan.
+
+**Penerapan di proyek kami:** Empat hal itu sama dengan Test Plan, kasus uji, bug report, dan laporan penyelesaian. Dokumen lain (model uji, log eksekusi, laporan status) kami pertahankan karena tugas meminta dokumentasi sesuai standar dan progres mingguan.
+
+
+### 3. Severity dan priority: bagaimana ditentukan, siapa yang memutuskan
+
+**Jawaban Narasumber:** *Severity* adalah seberapa besar dampak teknis bug pada sistem atau pengguna, dan biasanya diusulkan oleh tester. *Priority* adalah seberapa cepat harus diperbaiki, dan biasanya diputuskan oleh product owner, manajer proyek, atau forum triase bersama tim pengembang berdasarkan kebutuhan bisnis. Keduanya bisa berbeda: bug kecil di halaman utama yang dilihat semua orang bisa berseverity rendah tetapi berprioritas tinggi, sedangkan bug berat di fitur yang jarang dipakai bisa berprioritas rendah.
+
+**Penerapan di proyek kami:** Penguji mengisi severity, dan priority diisi sebagai usulan karena keputusan akhir ada pada pemilik web. Contoh: BUG-001 berseverity Medium.
+
+
+### 4. Alur bug dari ditemukan sampai ditutup
+
+**Jawaban Narasumber:** Alur umum: ditemukan dan dilaporkan (Open/New), ditinjau dan ditugaskan, diperbaiki (In Progress, lalu Fixed), diuji ulang oleh tester (Retest/Verify), lalu ditutup (Closed) jika lolos atau dibuka lagi (Reopened) jika masih gagal. Status lain: Rejected, Duplicate, Cannot Reproduce, Won't Fix. Nama status berbeda antar alat dan tim.
+
+**Penerapan di proyek kami:** Template dosen memakai Open, In Progress, Retest, Closed. Karena kami penguji dan bukan pengembang, status berhenti di Open sampai pemilik memperbaiki.
+
+
+### 5. Seberapa jauh tester membaca source code
+
+**Jawaban Narasumber:** Tester black-box umumnya tidak membaca kode, tetapi sering memakai pengetahuan tambahan seperti log, basis data, dan respons API (disebut gray-box). Pengujian white-box (unit test, code review, analisis jalur) lebih sering dilakukan pengembang atau tester dengan kemampuan pemrograman (misalnya SDET). Kapan black-box saja cukup tergantung risiko: untuk fungsi kritis atau keamanan, pemeriksaan kode menambah keyakinan.
+
+**Penerapan di proyek kami:** Kami memakai keduanya: black-box dari tampilan web, white-box dari source code di salinan lokal. Keduanya dipisahkan dokumennya supaya jelas mana temuan dari tampilan dan mana dari kode.
+
+
+### 6. Teknik perancangan kasus uji black-box yang sering dipakai
+
+**Jawaban Narasumber:** Partisi ekuivalen dan analisis nilai batas paling sering dipakai karena sederhana dan efektif untuk masukan. Tabel keputusan dipakai untuk aturan bisnis dengan kombinasi kondisi, dan transisi status untuk alur dengan status. Banyak tester juga memakai pengujian eksploratif berbasis pengalaman. Rancangan formal dituliskan terutama jika diperlukan sebagai bukti atau untuk proyek besar. Pada proyek kecil, sebagian cukup dituliskan ringkas.
+
+**Penerapan di proyek kami:** Teknik dituliskan di Model Uji (MU-001 sampai MU-006) dan setiap kasus uji menunjuk modelnya.
+
+
+### 7. Seberapa rinci hasil aktual dan bukti
+
+**Jawaban Narasumber:** Laporan yang baik memungkinkan pengembang mengulang masalah tanpa bertanya: langkah yang jelas, hasil diharapkan dan hasil aktual (apa yang benar-benar terlihat, bukan dugaan), lingkungan (OS, peramban, versi), dan bukti seperti screenshot, video, atau log. Untuk bug yang tidak selalu muncul, ditulis seberapa sering terjadi.
+
+**Penerapan di proyek kami:** Kolom Hasil aktual diisi dari yang teramati, tiap kasus punya bukti di `evidence/`, dan bug report memuat Reproducibility.
+
+
+## Hasil konsultasi sebenarnya (diisi hanya jika terjadi)
+
+| Butir | Isi |
+| --- | --- |
+| Nama narasumber | Ilham Permana Taufik |
+| Jabatan dan perusahaan |  "anonim atas permintaan narasumber" |
+| Tanggal dan bentuk sesi | 11/12/2-26 |
+| Pewawancara dan pencatat | Kelompok 9 |
+
